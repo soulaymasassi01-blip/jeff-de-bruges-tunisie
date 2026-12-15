@@ -1,0 +1,451 @@
+{
+  "source": {
+    "document": "CATALOGUE JEFF DE BRUGES à jour sd.pdf",
+    "title": "Catalogue cadeaux entreprise 2026/2027",
+    "pages": 28,
+    "note": "Les numéros de page correspondent aux 28 pages (planches) du fichier PDF. Les prix sont exprimés en millimes (1 DT = 1 000 millimes) ; « price_text » reproduit le libellé exact du catalogue."
+  },
+  "categories": [
+    { "slug": "chocolats", "name": "Nos chocolats", "description": "Ballotins, boîtes et spécialités chocolatées Jeff de Bruges.", "cover": "ballotins-pile", "sort": 1 },
+    { "slug": "ballotins", "parent": "chocolats", "name": "Ballotins", "description": "Le ballotin, à composer selon vos envies : praliné croustillant, ganache fondante ou caramel onctueux.", "cover": "ballotin-ouvert", "sort": 1 },
+    { "slug": "boites-et-coffrets", "parent": "chocolats", "name": "Boîtes & coffrets", "description": "Boîtes cacao, boîtes spécialités et boîtes Macao bambou.", "cover": "boites-cacao-bleu-marron", "sort": 2 },
+    { "slug": "specialites", "parent": "chocolats", "name": "Spécialités", "description": "Giandujas, Divins Desserts et Juliettes : les créations signatures.", "cover": "giandujas-boite-metal", "sort": 3 },
+    { "slug": "presentations-artisanales", "name": "Présentations artisanales", "description": "Pièces artisanales en céramique, verre soufflé, cuivre et bois, garnies de chocolats Jeff de Bruges.", "cover": "presentoirs-coquillage", "sort": 2 },
+    { "slug": "ceramique", "parent": "presentations-artisanales", "name": "Céramique", "description": "Céramique blanche et céramique bleue.", "cover": "coupe-pinia", "sort": 1 },
+    { "slug": "verre-souffle", "parent": "presentations-artisanales", "name": "Verre soufflé", "description": "Pièces en verre soufflé façonnées à la main.", "cover": "coupe-feuille-verre", "sort": 2 },
+    { "slug": "cuivre", "parent": "presentations-artisanales", "name": "Cuivre", "description": "Présentations en cuivre.", "cover": "coupe-cuivre", "sort": 3 },
+    { "slug": "bois", "parent": "presentations-artisanales", "name": "Bois", "description": "Plateaux en bois.", "cover": "plateau-bois-dessus", "sort": 4 }
+  ],
+  "collections": [
+    { "slug": "les-ballotins", "name": "Les ballotins", "kind": "permanente", "theme": "turquoise", "cover": "ballotins-pile", "sort": 1,
+      "tagline": "Compose ton ballotin",
+      "description": "Choisir son chocolat, c’est tout un art, praliné croustillant, ganache fondante ou caramel onctueux… quel sera votre assortiment parfait ?" },
+    { "slug": "boites-cacao", "name": "Boîtes cacao bleu et marron", "kind": "permanente", "theme": "turquoise", "cover": "boites-cacao-bleu-marron", "sort": 2,
+      "tagline": "Le plaisir d’ouvrir une boîte de chocolat",
+      "description": "Le plaisir d’ouvrir une boîte de chocolat ne se raconte pas, il se déguste avec des recettes savoureuses." },
+    { "slug": "boites-specialites", "name": "Boîtes spécialités", "kind": "permanente", "theme": "ciel", "cover": "boites-specialites", "sort": 3,
+      "tagline": "Fruitées ou chocolatées",
+      "description": "Fruitées ou chocolatées, il y a des spécialités pour toutes les envies." },
+    { "slug": "macao-bambou", "name": "Boîtes Macao bambou", "kind": "permanente", "theme": "caramel", "cover": "macao-bambou-bonbons", "sort": 4,
+      "tagline": "Bonbons ou carrés de chocolat",
+      "description": "Des boîtes en bambou garnies de bonbons de chocolat ou de carrés de chocolat. Thé ou café ? Ce petit carré de chocolat accorde une pause de 4,5 g de bonheur." },
+    { "slug": "giandujas", "name": "Les Giandujas", "kind": "permanente", "theme": "pastel", "cover": "giandujas-boite-metal", "sort": 5,
+      "tagline": "Du fondant et du croquant !",
+      "description": "Une boîte au design à la fois identitaire et de bonne humeur avec ses couleurs pastels. Imaginez notre fameux gianduja, ce fin praliné aux noisettes, lisse et onctueux, dans lequel sont plongées deux noisettes caramélisées, irrésistible !" },
+    { "slug": "divins-desserts", "name": "Les Divins Desserts", "kind": "permanente", "theme": "lavande", "cover": "divins-desserts-boite", "sort": 6,
+      "tagline": "Les chocolats qui se prennent pour des pâtisseries",
+      "description": "Envie de réinventer le moment du dessert ou de plonger dans une boîte de chocolats ? La gourmandise se double de l’inattendu, c’est divin !" },
+    { "slug": "les-juliettes", "name": "Les Juliettes", "kind": "permanente", "theme": "framboise", "cover": "juliettes-boites", "sort": 7,
+      "tagline": "Le plaisir à partager",
+      "description": "Avec une légère impertinence et une totale gourmandise, les Juliettes sont du plaisir à partager." },
+    { "slug": "ceramique-blanche", "name": "Céramique blanche", "kind": "artisanale", "theme": "creme", "cover": "ceramique-blanche-ambiance", "sort": 8, "featured": true,
+      "tagline": "Un travail minutieux des matières, des finitions élégantes et une attention particulière aux détails.",
+      "description": "L’alliance du savoir-faire artisanal et du chocolat Jeff de Bruges : chaque coffret est bien plus qu’un simple écrin, c’est une création artisanale qui sublime l’art du chocolat. Nos présentations en céramique et cuivre sont pensées avec le même soin que nos recettes." },
+    { "slug": "ceramique-bleue", "name": "Céramique bleue", "kind": "artisanale", "theme": "canard", "cover": "ceramique-bleue-ambiance", "sort": 9, "featured": true,
+      "tagline": "Des pièces émaillées aux reflets profonds.",
+      "description": "Coupes, pots, bonbonnières et vide-poches en céramique bleue, garnis de chocolats Jeff de Bruges." },
+    { "slug": "verre-souffle", "name": "Verre soufflé", "kind": "artisanale", "theme": "ambre", "cover": "verre-souffle-ambiance", "sort": 10, "featured": true,
+      "tagline": "L’élégance du geste artisanal.",
+      "description": "Symbole de raffinement, les présentations en verre soufflé artisanal incarnent l’alliance parfaite entre l’art de la matière et l’art du chocolat. Chaque pièce, façonnée à la main, révèle le travail minutieux des artisans. Remplie des chocolats Jeff de Bruges, elle devient un véritable objet d’émotion : un cadeau noble, durable et authentique." },
+    { "slug": "cuivre", "name": "Cuivre", "kind": "artisanale", "theme": "cuivre", "cover": "cuivre-ambiance", "sort": 11, "featured": true,
+      "tagline": "Une matière noble pour une gourmandise d’exception.",
+      "description": "Chaque présentation en cuivre met en valeur les créations chocolatées avec élégance et authenticité, transformant un simple cadeau en objet de prestige. Une alliance unique entre matière noble et gourmandise d’exception." },
+    { "slug": "plateaux-en-bois", "name": "Plateaux en bois", "kind": "artisanale", "theme": "bois", "cover": "plateau-bois-perspective", "sort": 12, "featured": true,
+      "tagline": "Le grand format à partager.",
+      "description": "Plateaux en bois garnis de chocolats Jeff de Bruges, en trois tailles." }
+  ],
+  "products": [
+    { "slug": "ballotin-de-chocolats", "name": "Ballotin de chocolats", "category": "ballotins", "collection": "les-ballotins", "page": 5, "featured": true,
+      "images": ["ballotins-pile", "ballotin-ouvert"],
+      "description": "Choisir son chocolat, c’est tout un art : praliné croustillant, ganache fondante ou caramel onctueux… Composez votre assortiment parfait dans le ballotin Jeff de Bruges, du n°1 au n°6.",
+      "variants": [
+        { "label": "Ballotin n°1", "weight_g": 230, "pieces_min": 19, "pieces_max": 21, "price": 50500, "price_text": "50.500dt" },
+        { "label": "Ballotin n°2", "weight_g": 350, "pieces_min": 27, "pieces_max": 32, "price": 75750, "price_text": "75.750dt" },
+        { "label": "Ballotin n°3", "weight_g": 470, "pieces_min": 38, "pieces_max": 42, "price": 101000, "price_text": "101.000dt" },
+        { "label": "Ballotin n°4", "weight_g": 705, "pieces_min": 56, "pieces_max": 63, "price": 151500, "price_text": "151.500dt" },
+        { "label": "Ballotin n°5", "weight_g": 940, "pieces_min": 73, "pieces_max": 83, "price": 202000, "price_text": "202.000dt" },
+        { "label": "Ballotin n°6", "weight_g": 1440, "pieces_min": 111, "pieces_max": 125, "price": 303000, "price_text": "303.000dt" }
+      ] },
+    { "slug": "boite-cacao-bleu-et-marron", "name": "Boîte cacao bleu et marron", "category": "boites-et-coffrets", "collection": "boites-cacao", "page": 5, "featured": true,
+      "images": ["boites-cacao-bleu-marron"],
+      "description": "Le plaisir d’ouvrir une boîte de chocolat ne se raconte pas, il se déguste avec des recettes savoureuses. Les boîtes cacao, aux motifs de feuilles de cacaoyer turquoise et chocolat, existent en formats rectangle, rond et carré.",
+      "variants": [
+        { "label": "Rectangle", "weight_g": 290, "price": 114500, "price_text": "114.500dt" },
+        { "label": "Ronde T1", "weight_g": 250, "price": 104500, "price_text": "104.500dt" },
+        { "label": "Ronde T2", "weight_g": 385, "price": 148500, "price_text": "148.500dt" },
+        { "label": "Carrée T1", "weight_g": 455, "price": 157500, "price_text": "157.500dt" },
+        { "label": "Carrée T2", "weight_g": 600, "price": 197500, "price_text": "197.500 dt" }
+      ] },
+    { "slug": "boite-specialites", "name": "Boîte spécialités", "category": "boites-et-coffrets", "collection": "boites-specialites", "page": 6, "featured": true,
+      "images": ["boites-specialites"],
+      "description": "Fruitées ou chocolatées, il y a des spécialités pour toutes les envies. Trois tailles de boîtes nouées du ruban Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 195, "price": 59500, "price_text": "59.500dt" },
+        { "label": "T2", "weight_g": 310, "price": 89500, "price_text": "89.500 dt" },
+        { "label": "T3", "weight_g": 795, "price": 198500, "price_text": "198.500dt" }
+      ] },
+    { "slug": "boite-macao-bambou-bonbons-de-chocolat", "name": "Boîte Macao bambou — bonbons de chocolat", "category": "boites-et-coffrets", "collection": "macao-bambou", "page": 7,
+      "images": ["macao-bambou-bonbons"],
+      "description": "Une boîte en bambou nouée d’un ruban Jeff de Bruges, garnie d’un assortiment de bonbons de chocolat.",
+      "variants": [
+        { "label": "T1", "weight_g": 165, "price": 49500, "price_text": "49.500dt" },
+        { "label": "T2", "weight_g": 350, "price": 97500, "price_text": "97.500dt" },
+        { "label": "T3", "weight_g": 500, "price": 138500, "price_text": "138.500dt" }
+      ] },
+    { "slug": "boite-macao-bambou-carres-de-chocolat", "name": "Boîte Macao bambou — carrés de chocolat", "category": "boites-et-coffrets", "collection": "macao-bambou", "page": 7,
+      "images": ["macao-bambou-carres", "macao-bambou-carres-gamme"],
+      "description": "Thé ou café ? Ce petit carré de chocolat accorde une pause de 4,5 g de bonheur. Une boîte en bambou garnie de carrés de chocolat.",
+      "variants": [
+        { "label": "24 carrés", "weight_g": 120, "pieces_min": 24, "pieces_max": 24, "price": 44500, "price_text": "44.500dt" },
+        { "label": "40 carrés", "weight_g": 200, "pieces_min": 40, "pieces_max": 40, "price": 69500, "price_text": "69.500dt" },
+        { "label": "60 carrés", "weight_g": 300, "pieces_min": 60, "pieces_max": 60, "price": 104500, "price_text": "104.500dt" }
+      ] },
+    { "slug": "boite-metal-giandujas", "name": "Boîte métal Giandujas", "category": "specialites", "collection": "giandujas", "page": 8, "featured": true,
+      "images": ["giandujas-boite-metal", "giandujas-ouverte", "gianduja-detail", "giandujas-joyeux", "giandujas-gamme"],
+      "description": "Les Giandujas aux deux noisettes : du fondant et du croquant ! Un fin praliné aux noisettes, lisse et onctueux, dans lequel sont plongées deux noisettes caramélisées. Une boîte au design à la fois identitaire et de bonne humeur avec ses couleurs pastels.",
+      "details": "4 recettes : Giandujas 2 noisettes & chocolat au lait ; Giandujas 2 noisettes et chocolat noir ; Giandujas 2 noisettes, chocolat au lait & crêpe dentelle ; Giandujas 2 noisettes, chocolat au lait + framboise & meringue.",
+      "variants": [
+        { "label": "Boîte métal 28 pièces", "weight_g": 265, "pieces_min": 28, "pieces_max": 28, "price": 79500, "price_text": "79.500dt" }
+      ] },
+    { "slug": "les-divins-desserts", "name": "Les Divins Desserts", "subtitle": "Nouveau", "category": "specialites", "collection": "divins-desserts", "page": 9, "featured": true,
+      "images": ["divins-desserts-boite", "divins-desserts-ouverte"],
+      "description": "Les chocolats qui se prennent pour des pâtisseries. Envie de réinventer le moment du dessert ou de plonger dans une boîte de chocolats ? La gourmandise se double de l’inattendu, c’est divin !",
+      "details": "4 recettes : Crème brûlée, Fraisier, Tarte au citron, Paris-Brest.",
+      "variants": [
+        { "label": "T1", "weight_g": 265, "price": 66500, "price_text": "66.500dt" },
+        { "label": "T2", "weight_g": 395, "price": 97500, "price_text": "97.500dt" }
+      ] },
+    { "slug": "boite-juliette", "name": "Boîte Juliette", "category": "specialites", "collection": "les-juliettes", "page": 10,
+      "images": ["juliettes-boites", "juliettes-ouverte", "juliettes-eventail", "juliettes-detail"],
+      "description": "Avec une légère impertinence et une totale gourmandise, les Juliettes sont du plaisir à partager.",
+      "variants": [
+        { "label": "Rectangle", "weight_g": 205, "price": 62500, "price_text": "62.500dt" },
+        { "label": "Carrée", "weight_g": 397, "price": 98500, "price_text": "98.500dt" }
+      ] },
+
+    { "slug": "presentoir-coquillage", "name": "Présentoir coquillage", "category": "ceramique", "collection": "ceramique-blanche", "page": 12, "featured": true,
+      "images": ["presentoirs-coquillage", "ceramique-blanche-ambiance"],
+      "description": "Présentoir en forme de coquillage en céramique blanche, sur pied en métal martelé, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 350, "price": 182450, "price_text": "182.450dt" },
+        { "label": "T2", "weight_g": 550, "price": 252500, "price_text": "252.500dt" }
+      ] },
+    { "slug": "coupe-ajouree", "name": "Coupe ajourée", "category": "ceramique", "collection": "ceramique-blanche", "page": 13,
+      "images": ["coupes-ajourees"],
+      "description": "Coupe ajourée sur pied en céramique blanche, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 300, "price": 134000, "price_text": "134.000dt" },
+        { "label": "T2", "weight_g": 400, "price": 184000, "price_text": "184.000dt" },
+        { "label": "T3", "weight_g": 700, "price": 284000, "price_text": "284.000dt" }
+      ] },
+    { "slug": "bol-texture", "name": "Bol texturé", "category": "ceramique", "collection": "ceramique-blanche", "page": 13,
+      "images": ["bols-textures"],
+      "description": "Bol en céramique texturée, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 130, "price": 58500, "price_text": "58.500dt" },
+        { "label": "T2", "weight_g": 200, "price": 82500, "price_text": "82.500dt" }
+      ] },
+    { "slug": "bonbonniere-ceramique-et-cuivre", "name": "Bonbonnière céramique et cuivre", "category": "ceramique", "collection": "ceramique-blanche", "page": 13,
+      "images": ["bonbonniere-ceramique-cuivre"],
+      "description": "Bonbonnière en céramique blanche et son couvercle martelé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 300, "price": 152500, "price_text": "152.500dt" }
+      ] },
+    { "slug": "pot-ajoure", "name": "Pot ajouré", "category": "ceramique", "collection": "ceramique-blanche", "page": 14,
+      "images": ["pots-ajoures"],
+      "description": "Pot ajouré en céramique blanche, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 150, "price": 79500, "price_text": "79.500dt" },
+        { "label": "T2", "weight_g": 250, "price": 119500, "price_text": "119.500dt" }
+      ] },
+    { "slug": "bol-ajoure", "name": "Bol ajouré", "category": "ceramique", "collection": "ceramique-blanche", "page": 14,
+      "images": ["bols-ajoures"],
+      "description": "Bol ajouré en céramique blanche, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 130, "price": 57000, "price_text": "57.000dt" },
+        { "label": "T2", "weight_g": 150, "price": 69800, "price_text": "69.800dt" },
+        { "label": "T3", "weight_g": 200, "price": 84700, "price_text": "84.700dt" }
+      ] },
+    { "slug": "coupelle-feuille", "name": "Coupelle feuille", "category": "ceramique", "collection": "ceramique-blanche", "page": 15,
+      "images": ["coupelle-feuille", "ceramique-blanche-planche-15"],
+      "description": "Coupelle en forme de feuille en céramique blanche, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 250, "price": 114500, "price_text": "114.500dt" }
+      ] },
+    { "slug": "pot-vague", "name": "Pot vague", "category": "ceramique", "collection": "ceramique-blanche", "page": 15,
+      "images": ["pots-vague", "ceramique-blanche-planche-15"],
+      "description": "Pot en céramique blanche aux reliefs ondulés, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 150, "price": 57500, "price_text": "57.500dt" },
+        { "label": "T2", "weight_g": 200, "price": 84500, "price_text": "84.500dt" }
+      ] },
+    { "slug": "coupe-coquillage", "name": "Coupe coquillage", "category": "ceramique", "collection": "ceramique-blanche", "page": 15,
+      "images": ["coupe-coquillage", "ceramique-blanche-planche-15"],
+      "description": "Coupe en forme de coquillage en céramique blanche, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 200, "price": 98500, "price_text": "98.500dt" }
+      ] },
+
+    { "slug": "coupe-pinia", "name": "Coupe Pinia", "category": "ceramique", "collection": "ceramique-bleue", "page": 16, "featured": true,
+      "images": ["coupe-pinia", "ceramique-bleue-ambiance"],
+      "description": "Coupe Pinia en céramique bleue, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 200, "price": 97000, "price_text": "97.000dt" }
+      ] },
+    { "slug": "vide-poche-pinia", "name": "Vide-poche Pinia", "category": "ceramique", "collection": "ceramique-bleue", "page": 16,
+      "images": ["vide-poche-pinia", "ceramique-bleue-ambiance"],
+      "description": "Vide-poche Pinia en céramique bleue, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 400, "price": 169000, "price_text": "169.000dt" }
+      ] },
+    { "slug": "pot-ondule", "name": "Pot ondulé", "category": "ceramique", "collection": "ceramique-bleue", "page": 17,
+      "images": ["pot-ondule"],
+      "description": "Pot ondulé en céramique bleue, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 200, "price": 89000, "price_text": "89.000dt" }
+      ] },
+    { "slug": "bonbonniere-cylindre", "name": "Bonbonnière cylindre", "category": "ceramique", "collection": "ceramique-bleue", "page": 17,
+      "images": ["bonbonniere-cylindre"],
+      "description": "Bonbonnière cylindre en céramique bleue, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 350, "price": 179900, "price_text": "179.900dt" }
+      ] },
+    { "slug": "coupe-baroque", "name": "Coupe Baroque", "category": "ceramique", "collection": "ceramique-bleue", "page": 18,
+      "images": ["coupe-baroque"],
+      "description": "Coupe Baroque sur pied en céramique bleue, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 300, "price": 148000, "price_text": "148.000 dt" }
+      ] },
+    { "slug": "bougeoir-oursin", "name": "Bougeoir oursin", "category": "ceramique", "collection": "ceramique-bleue", "page": 18,
+      "images": ["bougeoir-oursin"],
+      "description": "Bougeoir oursin en céramique bleue, garni de chocolats Jeff de Bruges.",
+      "source_note": "Orthographe du catalogue : « Bougeoire oursin ».",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 170, "price": 87500, "price_text": "87.500 dt" }
+      ] },
+
+    { "slug": "coupe-feuille-verre-souffle", "name": "Coupe feuille", "category": "verre-souffle", "collection": "verre-souffle", "page": 19, "featured": true,
+      "images": ["coupe-feuille-verre", "verre-souffle-ambiance"],
+      "description": "Coupe feuille en verre soufflé, façonnée à la main, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 550, "price": 235000, "price_text": "235.000dt" }
+      ] },
+    { "slug": "coupe-syngria", "name": "Coupe Syngria", "category": "verre-souffle", "collection": "verre-souffle", "page": 20,
+      "images": ["coupe-syngria"],
+      "description": "Coupe Syngria en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 450, "price": 194000, "price_text": "194.000 dt" }
+      ] },
+    { "slug": "bonbonniere-verre-souffle", "name": "Bonbonnière en verre soufflé", "category": "verre-souffle", "collection": "verre-souffle", "page": 20,
+      "images": ["bonbonniere-verre"],
+      "description": "Bonbonnière en verre soufflé avec son couvercle, garnie de chocolats Jeff de Bruges.",
+      "source_note": "Libellé du catalogue : « Bonbonnière » (précision « en verre soufflé » ajoutée pour la distinguer des autres bonbonnières).",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 350, "price": 158500, "price_text": "158.500 dt" }
+      ] },
+    { "slug": "chope", "name": "Chope", "category": "verre-souffle", "collection": "verre-souffle", "page": 21,
+      "images": ["chopes"],
+      "description": "Chope en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 130, "price": 59500, "price_text": "59.500 dt" },
+        { "label": "T2", "weight_g": 170, "price": 72500, "price_text": "72.500 dt" }
+      ] },
+    { "slug": "bonbonniere-sougui", "name": "Bonbonnière Sougui", "category": "verre-souffle", "collection": "verre-souffle", "page": 21,
+      "images": ["bonbonniere-sougui"],
+      "description": "Bonbonnière Sougui en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 450, "price": 157000, "price_text": "157.000dt" }
+      ] },
+    { "slug": "ravier", "name": "Ravier", "category": "verre-souffle", "collection": "verre-souffle", "page": 22,
+      "images": ["raviers"],
+      "description": "Ravier en verre soufflé, garni de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "T1", "weight_g": 200, "price": 84500, "price_text": "84.500 dt" },
+        { "label": "T2", "weight_g": 250, "price": 99500, "price_text": "99.500 dt" },
+        { "label": "T3", "weight_g": 400, "price": 148500, "price_text": "148.500 dt" }
+      ] },
+    { "slug": "coupe-sur-pied", "name": "Coupe sur pied", "category": "verre-souffle", "collection": "verre-souffle", "page": 23,
+      "images": ["coupe-sur-pied"],
+      "description": "Grande coupe sur pied en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "GM", "weight_g": 450, "price": 187500, "price_text": "187.500 dt" }
+      ] },
+    { "slug": "coupe-nelson", "name": "Coupe Nelson", "category": "verre-souffle", "collection": "verre-souffle", "page": 23,
+      "images": ["coupe-nelson"],
+      "description": "Coupe Nelson sur pied en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 300, "price": 147000, "price_text": "147.000 dt" }
+      ] },
+    { "slug": "assiette-trois-boules", "name": "Assiette trois boules", "category": "verre-souffle", "collection": "verre-souffle", "page": 24,
+      "images": ["assiette-trois-boules"],
+      "description": "Assiette en verre soufflé reposant sur trois boules, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 400, "price": 194700, "price_text": "194.700 dt" }
+      ] },
+    { "slug": "coupe-a-fruits-ondulee", "name": "Coupe à fruits ondulée", "category": "verre-souffle", "collection": "verre-souffle", "page": 24,
+      "images": ["coupe-fruits-ondulee"],
+      "description": "Coupe à fruits ondulée en verre soufflé, garnie de chocolats Jeff de Bruges.",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 1000, "price": 333000, "price_text": "333.000 dt" }
+      ] },
+
+    { "slug": "coupe-dzeta", "name": "Coupe Dzeta", "category": "cuivre", "collection": "cuivre", "page": 25, "featured": true,
+      "images": ["coupe-cuivre", "cuivre-ambiance"],
+      "description": "Coupe Dzeta en cuivre, garnie de chocolats Jeff de Bruges.",
+      "source_note": "Attribution des photographies à confirmer (deux produits cuivre, page 25).",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 750, "price": 495000, "price_text": "495.000 dt" }
+      ] },
+    { "slug": "coupe-kahena", "name": "Coupe Kahena", "category": "cuivre", "collection": "cuivre", "page": 25,
+      "images": ["cuivre-ambiance", "coupe-cuivre"],
+      "description": "Coupe Kahena en cuivre, garnie de chocolats Jeff de Bruges.",
+      "source_note": "Attribution des photographies à confirmer (deux produits cuivre, page 25).",
+      "variants": [
+        { "label": "Taille unique", "weight_g": 550, "price": 578000, "price_text": "578.000dt" }
+      ] },
+
+    { "slug": "plateau-en-bois", "name": "Plateau en bois", "category": "bois", "collection": "plateaux-en-bois", "page": 26, "featured": true,
+      "images": ["plateau-bois-perspective", "plateau-bois-dessus"],
+      "description": "Plateau en bois garni d’un assortiment de chocolats Jeff de Bruges, disponible en trois tailles.",
+      "variants": [
+        { "label": "T1", "weight_g": 900, "price": 325000, "price_text": "325.000dt" },
+        { "label": "T2", "weight_g": 1300, "price": 425000, "price_text": "425.000dt" },
+        { "label": "T3", "weight_g": 1900, "price": 565000, "price_text": "565.000dt" }
+      ] }
+  ],
+  "allergens": {
+    "1": "Gluten (blé, orge)",
+    "2": "Œuf",
+    "3": "Arachides",
+    "4": "Soja",
+    "5": "Lait et lactose",
+    "6": "Graines de sésame",
+    "7": "Fruits à coque (noisettes, amandes, noix, noix de pécan, pistaches)"
+  },
+  "families": {
+    "blanc": { "name": "Chocolats blancs", "cacao": "25 % cacao*", "page": 3 },
+    "lait": { "name": "Chocolats au lait", "cacao": "35 % cacao minimum*", "page": 3 },
+    "noir": { "name": "Chocolats noirs", "cacao": "60 % cacao minimum*", "page": 4 },
+    "dessert": { "name": "Les Divins Desserts", "cacao": "", "page": 9 },
+    "gianduja": { "name": "Les Giandujas", "cacao": "", "page": 8 }
+  },
+  "recipes": [
+    { "slug": "blanc-maison-de-jeff", "name": "Maison de Jeff", "family": "blanc", "description": "Praliné amandes avec éclats d’amandes caramélisées et de miel", "allergens": [4,5,7] },
+    { "slug": "blanc-eden", "name": "Eden", "family": "blanc", "description": "Praliné noisettes et éclats d’amandes enrobé de chocolat au lait et de copeaux de chocolat blanc", "allergens": [4,5,7] },
+    { "slug": "blanc-rocher", "name": "Rocher", "family": "blanc", "description": "Praliné amandes et éclats croustillants", "allergens": [4,5,7] },
+    { "slug": "blanc-palet-jb-blanc", "name": "Palet JB blanc", "family": "blanc", "description": "Ganache intense de chocolat noir au cacao de Sao Tomé", "allergens": [4,5] },
+    { "slug": "blanc-biscuitine", "name": "Biscuitine", "family": "blanc", "description": "Praliné gianduja et éclats de riz soufflé", "allergens": [4,5,7] },
+    { "slug": "blanc-manon-cafe-jeff", "name": "Manon café Jeff", "family": "blanc", "description": "Duo praliné noisettes et crème au beurre au café, avec sa noisette caramélisée", "allergens": [4,5,7] },
+    { "slug": "blanc-manon", "name": "Manon", "family": "blanc", "description": "Duo praliné noisettes et crème légère vanille, éclats de noisettes caramélisées", "allergens": [4,5,7] },
+    { "slug": "blanc-vanillon", "name": "Vanillon", "family": "blanc", "description": "Crème au beurre à la vanille de Madagascar et sa noisette caramélisée", "allergens": [4,5,7] },
+    { "slug": "blanc-palet-jb-ambre", "name": "Palet JB ambré", "family": "blanc", "seasonal": true, "description": "Puissante ganache de chocolat noir au cacao d’Équateur", "allergens": [4,5] },
+    { "slug": "blanc-rocher-ambre", "name": "Rocher ambré", "family": "blanc", "seasonal": true, "description": "Praliné noisettes et éclats croustillants", "allergens": [4,5,7] },
+
+    { "slug": "lait-feuille", "name": "Feuille", "family": "lait", "description": "Praliné tendre aux noisettes", "allergens": [4,5,7] },
+    { "slug": "lait-jeff", "name": "Jeff", "family": "lait", "description": "Caramel filant à l’ancienne", "allergens": [4,5] },
+    { "slug": "lait-cornet-dore", "name": "Cornet doré", "family": "lait", "description": "Gianduja moelleux, aux noisettes et aux amandes", "allergens": [4,5,7] },
+    { "slug": "lait-cornet-bleu", "name": "Cornet bleu", "family": "lait", "description": "Gianduja croustillant et éclats de crêpe dentelle", "allergens": [1,4,5,7] },
+    { "slug": "lait-bloc-gianduja", "name": "Bloc Gianduja", "family": "lait", "description": "Gianduja fondant aux noisettes", "allergens": [4,5,7] },
+    { "slug": "lait-casse-noisette", "name": "Casse-noisette", "family": "lait", "description": "Praliné moelleux et noisette entière caramélisée", "allergens": [4,5,7] },
+    { "slug": "lait-samali", "name": "Samali", "family": "lait", "seasonal": true, "description": "Ganache de chocolat au lait aux fruits de la passion", "allergens": [4,5] },
+    { "slug": "lait-palet-jb", "name": "Palet JB", "family": "lait", "description": "Ganache de chocolat noir au cacao de Saint-Domingue", "allergens": [4,5] },
+    { "slug": "lait-eduardo", "name": "Eduardo", "family": "lait", "description": "Ganache de chocolat au lait et coulis de fruit du cacaoyer, éclats de fèves de cacao", "allergens": [4,5] },
+    { "slug": "lait-maison-de-jeff", "name": "Maison de Jeff", "family": "lait", "description": "Praliné aux amandes et éclats de nougat au miel", "allergens": [2,4,5,7] },
+    { "slug": "lait-rocher", "name": "Rocher", "family": "lait", "description": "Praliné noisettes et éclats croustillants", "allergens": [4,5,7] },
+    { "slug": "lait-buchette", "name": "Buchette", "family": "lait", "description": "Praliné et éclats de meringue", "allergens": [1,2,4,5,7] },
+    { "slug": "lait-trefle", "name": "Trèfle", "family": "lait", "description": "Ganache de chocolat au lait au thé Earl Grey", "allergens": [4,5] },
+    { "slug": "lait-nuttine", "name": "Nuttine", "family": "lait", "description": "Praliné croustillant et noisette entière caramélisée", "allergens": [1,4,5,7] },
+    { "slug": "lait-ballotin", "name": "Ballotin", "family": "lait", "description": "Praliné noisettes et éclats d’amandes caramélisées et salées", "allergens": [4,5,7] },
+    { "slug": "lait-bruxelles", "name": "Bruxelles", "family": "lait", "description": "Ganache onctueuse de chocolat au lait au cacao de Madagascar", "allergens": [4,5] },
+    { "slug": "lait-feuillantine", "name": "Feuillantine", "family": "lait", "seasonal": true, "description": "Praliné gianduja et émietté de crêpe dentelle", "allergens": [1,4,5,7] },
+    { "slug": "lait-petite-meringue-mangue", "name": "Petite meringue mangue", "family": "lait", "seasonal": true, "description": "Suprême de chocolat à la mangue et sa meringue, éclats de noisettes", "allergens": [1,2,4,5,7] },
+    { "slug": "lait-pop-corn", "name": "Pop-corn", "family": "lait", "description": "Suprême de chocolat avec éclats de maïs torréfié, façon pop-corn", "allergens": [4,5] },
+    { "slug": "lait-ecuador", "name": "Ecuador", "family": "lait", "description": "Ganache de chocolat noir intense au cacao d’origine Équateur", "allergens": [4,5] },
+    { "slug": "lait-petite-meringue-groseille", "name": "Petite meringue groseille", "family": "lait", "seasonal": true, "description": "Suprême de chocolat noir à la groseille et sa meringue, éclats de biscuits", "allergens": [1,2,4,5] },
+
+    { "slug": "noir-feuille", "name": "Feuille", "family": "noir", "description": "Praliné intense aux noisettes", "allergens": [4,5,7] },
+    { "slug": "noir-bruxelles", "name": "Bruxelles", "family": "noir", "description": "Ganache corsée de chocolat noir au cacao du Pérou", "allergens": [4,5] },
+    { "slug": "noir-harvey", "name": "Harvey", "family": "noir", "description": "Praliné amandes onctueux et éclats de crumble", "allergens": [1,4,5,7] },
+    { "slug": "noir-ballotin", "name": "Ballotin", "family": "noir", "description": "Praliné et éclats de noisettes grillées et caramélisées", "allergens": [4,5,7] },
+    { "slug": "noir-palet-jb-noir-70", "name": "Palet JB noir 70 %", "family": "noir", "description": "Ganache aromatique de chocolat noir au cacao du Venezuela", "allergens": [4,5] },
+    { "slug": "noir-guayaquil", "name": "Guayaquil", "family": "noir", "description": "Ganache soyeuse de chocolat noir au cacao d’Équateur", "allergens": [4,5] },
+    { "slug": "noir-rocher", "name": "Rocher", "family": "noir", "seasonal": true, "description": "Praliné noisettes et éclats croustillants", "allergens": [4,5,7] },
+    { "slug": "noir-pistachine", "name": "Pistachine", "family": "noir", "description": "Pâte d’amandes et pâte de pistaches avec éclats de pistaches", "allergens": [4,5,7] },
+    { "slug": "noir-sevillana", "name": "Sévillana", "family": "noir", "description": "Ganache de chocolat noir et pépites d’orange confite", "allergens": [4,5] },
+    { "slug": "noir-trefle", "name": "Trèfle", "family": "noir", "seasonal": true, "description": "Praliné amandes onctueux et éclats de crumble", "allergens": [1,4,5,7] },
+    { "slug": "noir-ecuador", "name": "Ecuador", "family": "noir", "description": "Ganache de chocolat noir intense au cacao d’origine Équateur", "allergens": [4,5] },
+    { "slug": "noir-yuzu", "name": "Yuzu", "family": "noir", "seasonal": true, "description": "Duo de praliné parfumé au gingembre et d’un coulis de citron et de yuzu", "allergens": [1,2,4,5,7] },
+    { "slug": "noir-maison-de-jeff", "name": "Maison de Jeff", "family": "noir", "description": "Praliné noisettes et éclats d’amandes, épicé de cannelle et de coriandre", "allergens": [4,5,7] },
+    { "slug": "noir-bruges", "name": "Bruges", "family": "noir", "description": "Ganache de chocolat noir et caramel fondant", "allergens": [4,5] },
+    { "slug": "noir-orphee", "name": "Orphée", "family": "noir", "description": "Duo praliné et mousse de chocolat noir", "allergens": [4,5,7] },
+    { "slug": "noir-dentelle", "name": "Dentelle", "family": "noir", "description": "Praliné onctueux aux noisettes enveloppé d’éclats de crêpe dentelle", "allergens": [1,4,5,7] },
+    { "slug": "noir-petite-meringue-chocolat", "name": "Petite meringue chocolat", "family": "noir", "description": "Suprême de chocolat noir et sa meringue, éclats de fèves de cacao", "allergens": [1,2,4,5] },
+    { "slug": "noir-petite-meringue-cafe", "name": "Petite meringue café", "family": "noir", "description": "Suprême de chocolat noir au café et sa meringue, décor de chocolat au lait", "allergens": [1,2,4,5] },
+    { "slug": "noir-petite-meringue-citron", "name": "Petite meringue citron", "family": "noir", "description": "Suprême de chocolat au citron et sa meringue", "allergens": [1,2,4,5,7] },
+    { "slug": "noir-chistera", "name": "Chistera", "family": "noir", "seasonal": true, "description": "Ganache de chocolat noir à la cerise et au piment d’Espelette", "allergens": [4,5] },
+    { "slug": "noir-amandeus", "name": "Amandéus", "family": "noir", "seasonal": true, "description": "Praliné amandes et amande entière caramélisée", "allergens": [4,5,7] },
+    { "slug": "noir-gavroche", "name": "Gavroche", "family": "noir", "seasonal": true, "description": "Praliné croustillant aux éclats de biscuits et de graines", "allergens": [1,2,4,5,7] },
+    { "slug": "noir-cabochon", "name": "Cabochon", "family": "noir", "description": "Duo gianduja et ganache de chocolat au lait et au caramel au beurre salé", "allergens": [4,5,7] },
+    { "slug": "noir-bagatelle", "name": "Bagatelle", "family": "noir", "description": "Duo d’un coulis de framboise et d’un praliné avec éclats de maïs", "allergens": [1,4,5,7] },
+    { "slug": "noir-velvet", "name": "Velvet", "family": "noir", "seasonal": true, "description": "Duo gianduja noisettes et crème au beurre au chocolat noir intense, éclats de fèves de cacao", "allergens": [4,5,7] },
+    { "slug": "noir-satin", "name": "Satin", "family": "noir", "seasonal": true, "description": "Duo de massepain aux amandes et de gianduja aux noisettes", "allergens": [4,5,7] },
+
+    { "slug": "dessert-creme-brulee", "name": "Crème brûlée", "family": "dessert", "description": "Ganache de chocolat blanc à la vanille de Madagascar, chocolat au lait 35 % de cacao et éclats de sucre ambré", "allergens": [] },
+    { "slug": "dessert-fraisier", "name": "Fraisier", "family": "dessert", "description": "Crème au beurre à la fraise, chocolat noir 60 % de cacao et éclats de biscuits", "allergens": [] },
+    { "slug": "dessert-tarte-au-citron", "name": "Tarte au citron", "family": "dessert", "description": "Ganache de chocolat blanc au citron, chocolat noir 60 % de cacao et éclats de biscuits", "allergens": [] },
+    { "slug": "dessert-paris-brest", "name": "Paris-Brest", "family": "dessert", "description": "Crème au beurre à la noisette et au praliné, chocolat noir 60 % de cacao et éclats de noisettes caramélisées", "allergens": [] },
+
+    { "slug": "gianduja-lait", "name": "Giandujas 2 noisettes & chocolat au lait", "family": "gianduja", "description": "Gianduja aux deux noisettes caramélisées, chocolat au lait", "allergens": [] },
+    { "slug": "gianduja-noir", "name": "Giandujas 2 noisettes et chocolat noir", "family": "gianduja", "description": "Gianduja aux deux noisettes caramélisées, chocolat noir", "allergens": [] },
+    { "slug": "gianduja-crepe-dentelle", "name": "Giandujas 2 noisettes, chocolat au lait & crêpe dentelle", "family": "gianduja", "description": "Gianduja aux deux noisettes caramélisées, chocolat au lait et crêpe dentelle", "allergens": [] },
+    { "slug": "gianduja-framboise-meringue", "name": "Giandujas 2 noisettes, chocolat au lait + framboise & meringue", "family": "gianduja", "description": "Gianduja aux deux noisettes caramélisées, chocolat au lait, framboise et meringue", "allergens": [] }
+  ],
+  "stores": [
+    { "slug": "el-menzah-5", "name": "Boutique El Menzah 5", "address": "34, rue Ahmed Tlili, Menzah 5", "city": "Tunis",
+      "phones": ["+216 99 636 562", "+216 71 767 801"], "maps_query": "Jeff de Bruges, 34 rue Ahmed Tlili, El Menzah 5, Tunis", "sort": 1 },
+    { "slug": "carrefour-la-marsa", "name": "Boutique Carrefour La Marsa", "address": "Carrefour La Marsa, Sidi Daoued", "city": "La Marsa",
+      "phones": ["+216 25 053 053", "+216 71 779 877"], "maps_query": "Jeff de Bruges, Carrefour La Marsa, Sidi Daoued", "sort": 2 }
+  ],
+  "issues": [
+    { "severity": "bloquant", "entity": "site_settings", "ref": "contact_email", "page": 27,
+      "message": "Deux adresses e-mail différentes figurent dans le catalogue : « contactjeffdebrugestunisie@gmail.com » (p.27, rubrique « Contactez ») et « jeff.de.bruges.tunisie@gmail.com » (p.28, 4e de couverture). L'adresse de la p.28 (celle du cahier des charges) est utilisée par défaut. Merci de confirmer l'adresse officielle." },
+    { "severity": "bloquant", "entity": "catalogue_pdf", "ref": "page-6", "page": 6,
+      "message": "Le PDF contient une annotation de travail visible (icône de commentaire) en page 6 avec le texte « ajouter les photos we transfer ». Le téléchargement public du PDF est désactivé par défaut tant qu'une version nettoyée et validée n'est pas fournie." },
+    { "severity": "attention", "entity": "product", "ref": "boite-metal-giandujas", "page": 8,
+      "message": "Poids incohérent : le texte indique « Une boîte de 28 pièces ~ 260 g », l'étiquette de prix indique « 265g (28 pièces) ». Valeur retenue : 265 g (étiquette de prix)." },
+    { "severity": "attention", "entity": "product", "ref": "les-divins-desserts", "page": 9,
+      "message": "Poids incohérents : le visuel indique « Les boîtes pâtissières, 250 g — 375 g », les étiquettes de prix indiquent T1 265 g et T2 395 g. Valeurs retenues : celles des étiquettes de prix." },
+    { "severity": "attention", "entity": "product", "ref": "coupe-coquillage", "page": 15,
+      "message": "Attribution photo ambiguë : l'étiquette « Coupe coquillage 98.500dt — 200g » est placée près de la petite coupe, avec une flèche vers la grande coupe coquillage partiellement visible à droite. Photo principale retenue : la petite coupe. À confirmer." },
+    { "severity": "attention", "entity": "product", "ref": "coupe-dzeta", "page": 25,
+      "message": "Attribution photo à confirmer : la page 25 présente deux produits (Coupe Dzeta 750 g, Coupe Kahena 550 g) avec une photo d'ambiance (gauche) et une photo produit (droite), sans indiquer laquelle est laquelle. Attribution provisoire : photo produit → Dzeta, photo d'ambiance → Kahena." },
+    { "severity": "info", "entity": "product", "ref": "coupe-kahena", "page": 25,
+      "message": "Prix conservé tel quel : la Coupe Kahena (550 g) est plus chère (578,000 DT) que la Coupe Dzeta (750 g, 495,000 DT). Écart probablement lié à la pièce en cuivre ; à confirmer." },
+    { "severity": "attention", "entity": "recipe", "ref": "noir-amandeus…noir-satin", "page": 4,
+      "message": "Les 6 chocolats de la page 4 (droite) — Amandéus, Gavroche, Cabochon, Bagatelle, Velvet, Satin — n'ont pas de titre de famille. Ils ont été classés en « chocolats noirs » par continuité de mise en page. À confirmer." },
+    { "severity": "info", "entity": "recipe", "ref": "asterisque", "page": 4,
+      "message": "L'astérisque (*) a deux sens dans le guide : renvoi « pourcentages de cacao ou de beurre de cacao dans les chocolats de couverture » (p.3) et « Chocolats saisonniers » (p.4). Les chocolats marqués d'un astérisque après leur nom sont enregistrés comme « saisonniers »." },
+    { "severity": "info", "entity": "recipe", "ref": "blanc-palet-jb-blanc", "page": 3,
+      "message": "Le « Palet JB blanc », classé parmi les chocolats blancs, est décrit comme « ganache intense de chocolat noir au cacao de Sao Tomé ». Transcrit tel quel." },
+    { "severity": "info", "entity": "recipe", "ref": "dessert-*, gianduja-*", "page": 8,
+      "message": "Les recettes des Divins Desserts (p.9) et des Giandujas (p.8) n'ont pas d'indication d'allergènes dans le catalogue : aucune n'est affichée." },
+    { "severity": "info", "entity": "product", "ref": "boite-macao-bambou-*", "page": 7,
+      "message": "Orthographe : le titre de la page 7 indique « Boite Macao Bombou », les étiquettes de prix « Boite Macao bambou ». Libellé retenu : « Macao bambou »." },
+    { "severity": "info", "entity": "product", "ref": "bougeoir-oursin", "page": 18,
+      "message": "Orthographe : le catalogue indique « Bougeoire oursin ». Libellé retenu : « Bougeoir oursin »." },
+    { "severity": "info", "entity": "product", "ref": "bonbonniere-verre-souffle", "page": 20,
+      "message": "Le catalogue nomme ce produit simplement « Bonbonnière ». Libellé retenu : « Bonbonnière en verre soufflé », pour le distinguer des bonbonnières céramique, cylindre et Sougui." },
+    { "severity": "info", "entity": "product", "ref": "vide-poche-pinia", "page": 16,
+      "message": "La photo de la page 16 (gauche) montre deux pièces : le vide-poche Pinia (étiqueté) et une coupe sur pied bleue non étiquetée. Seul le vide-poche a été recadré et associé." },
+    { "severity": "info", "entity": "product", "ref": "prix", "page": null,
+      "message": "Prix conservés tels quels malgré des terminaisons inhabituelles : Présentoir coquillage T1 182,450 DT ; Bol ajouré T2 69,800 DT et T3 84,700 DT ; Bonbonnière cylindre 179,900 DT ; Assiette trois boules 194,700 DT." },
+    { "severity": "info", "entity": "product", "ref": "disponibilite", "page": null,
+      "message": "Le catalogue ne précise ni disponibilité, ni stock, ni conservation, ni ingrédients pour les présentations artisanales : ces champs sont laissés vides (« non renseigné »)." },
+    { "severity": "attention", "entity": "stores", "ref": "horaires, coordonnees-gps", "page": 28,
+      "message": "Le catalogue ne donne ni horaires d'ouverture ni coordonnées GPS des boutiques. Aucun horaire n'est affiché ; la carte et l'itinéraire utilisent une recherche d'adresse tant que la position exacte n'est pas validée dans l'administration." },
+    { "severity": "attention", "entity": "site_settings", "ref": "whatsapp, facebook", "page": 28,
+      "message": "Aucun numéro WhatsApp professionnel n'est indiqué : le bouton WhatsApp reste désactivé. La 4e de couverture mentionne Facebook et Instagram « JeffDeBrugesTunisie » sans URL : seule l'URL Instagram fournie dans le cahier des charges est activée." },
+    { "severity": "attention", "entity": "media", "ref": "droits", "page": null,
+      "message": "Toutes les photographies proviennent du catalogue tunisien 2026/2027 ; leur statut de droits est « à vérifier » jusqu'à validation par Jeff de Bruges. Le site français et la page Instagram n'étaient pas accessibles depuis l'environnement de développement : aucun visuel n'en a été repris." }
+  ]
+}

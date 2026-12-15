@@ -1,0 +1,66 @@
+﻿famille;nom;description;allergenes;saisonnier;page_catalogue
+blanc;Maison de Jeff;Praliné amandes avec éclats d’amandes caramélisées et de miel;4/5/7;false;3
+blanc;Eden;Praliné noisettes et éclats d’amandes enrobé de chocolat au lait et de copeaux de chocolat blanc;4/5/7;false;3
+blanc;Rocher;Praliné amandes et éclats croustillants;4/5/7;false;3
+blanc;Palet JB blanc;Ganache intense de chocolat noir au cacao de Sao Tomé;4/5;false;3
+blanc;Biscuitine;Praliné gianduja et éclats de riz soufflé;4/5/7;false;3
+blanc;Manon café Jeff;Duo praliné noisettes et crème au beurre au café, avec sa noisette caramélisée;4/5/7;false;3
+blanc;Manon;Duo praliné noisettes et crème légère vanille, éclats de noisettes caramélisées;4/5/7;false;3
+blanc;Vanillon;Crème au beurre à la vanille de Madagascar et sa noisette caramélisée;4/5/7;false;3
+blanc;Palet JB ambré;Puissante ganache de chocolat noir au cacao d’Équateur;4/5;true;3
+blanc;Rocher ambré;Praliné noisettes et éclats croustillants;4/5/7;true;3
+dessert;Crème brûlée;Ganache de chocolat blanc à la vanille de Madagascar, chocolat au lait 35 % de cacao et éclats de sucre ambré;;false;9
+dessert;Fraisier;Crème au beurre à la fraise, chocolat noir 60 % de cacao et éclats de biscuits;;false;9
+dessert;Tarte au citron;Ganache de chocolat blanc au citron, chocolat noir 60 % de cacao et éclats de biscuits;;false;9
+dessert;Paris-Brest;Crème au beurre à la noisette et au praliné, chocolat noir 60 % de cacao et éclats de noisettes caramélisées;;false;9
+gianduja;Giandujas 2 noisettes & chocolat au lait;Gianduja aux deux noisettes caramélisées, chocolat au lait;;false;8
+gianduja;Giandujas 2 noisettes et chocolat noir;Gianduja aux deux noisettes caramélisées, chocolat noir;;false;8
+gianduja;Giandujas 2 noisettes, chocolat au lait & crêpe dentelle;Gianduja aux deux noisettes caramélisées, chocolat au lait et crêpe dentelle;;false;8
+gianduja;Giandujas 2 noisettes, chocolat au lait + framboise & meringue;Gianduja aux deux noisettes caramélisées, chocolat au lait, framboise et meringue;;false;8
+lait;Feuille;Praliné tendre aux noisettes;4/5/7;false;3
+lait;Jeff;Caramel filant à l’ancienne;4/5;false;3
+lait;Cornet doré;Gianduja moelleux, aux noisettes et aux amandes;4/5/7;false;3
+lait;Cornet bleu;Gianduja croustillant et éclats de crêpe dentelle;1/4/5/7;false;3
+lait;Bloc Gianduja;Gianduja fondant aux noisettes;4/5/7;false;3
+lait;Casse-noisette;Praliné moelleux et noisette entière caramélisée;4/5/7;false;3
+lait;Samali;Ganache de chocolat au lait aux fruits de la passion;4/5;true;3
+lait;Palet JB;Ganache de chocolat noir au cacao de Saint-Domingue;4/5;false;3
+lait;Eduardo;Ganache de chocolat au lait et coulis de fruit du cacaoyer, éclats de fèves de cacao;4/5;false;3
+lait;Maison de Jeff;Praliné aux amandes et éclats de nougat au miel;2/4/5/7;false;3
+lait;Rocher;Praliné noisettes et éclats croustillants;4/5/7;false;3
+lait;Buchette;Praliné et éclats de meringue;1/2/4/5/7;false;3
+lait;Trèfle;Ganache de chocolat au lait au thé Earl Grey;4/5;false;3
+lait;Nuttine;Praliné croustillant et noisette entière caramélisée;1/4/5/7;false;3
+lait;Ballotin;Praliné noisettes et éclats d’amandes caramélisées et salées;4/5/7;false;3
+lait;Bruxelles;Ganache onctueuse de chocolat au lait au cacao de Madagascar;4/5;false;3
+lait;Feuillantine;Praliné gianduja et émietté de crêpe dentelle;1/4/5/7;true;3
+lait;Petite meringue mangue;Suprême de chocolat à la mangue et sa meringue, éclats de noisettes;1/2/4/5/7;true;3
+lait;Pop-corn;Suprême de chocolat avec éclats de maïs torréfié, façon pop-corn;4/5;false;3
+lait;Ecuador;Ganache de chocolat noir intense au cacao d’origine Équateur;4/5;false;3
+lait;Petite meringue groseille;Suprême de chocolat noir à la groseille et sa meringue, éclats de biscuits;1/2/4/5;true;3
+noir;Feuille;Praliné intense aux noisettes;4/5/7;false;4
+noir;Bruxelles;Ganache corsée de chocolat noir au cacao du Pérou;4/5;false;4
+noir;Harvey;Praliné amandes onctueux et éclats de crumble;1/4/5/7;false;4
+noir;Ballotin;Praliné et éclats de noisettes grillées et caramélisées;4/5/7;false;4
+noir;Palet JB noir 70 %;Ganache aromatique de chocolat noir au cacao du Venezuela;4/5;false;4
+noir;Guayaquil;Ganache soyeuse de chocolat noir au cacao d’Équateur;4/5;false;4
+noir;Rocher;Praliné noisettes et éclats croustillants;4/5/7;true;4
+noir;Pistachine;Pâte d’amandes et pâte de pistaches avec éclats de pistaches;4/5/7;false;4
+noir;Sévillana;Ganache de chocolat noir et pépites d’orange confite;4/5;false;4
+noir;Trèfle;Praliné amandes onctueux et éclats de crumble;1/4/5/7;true;4
+noir;Ecuador;Ganache de chocolat noir intense au cacao d’origine Équateur;4/5;false;4
+noir;Yuzu;Duo de praliné parfumé au gingembre et d’un coulis de citron et de yuzu;1/2/4/5/7;true;4
+noir;Maison de Jeff;Praliné noisettes et éclats d’amandes, épicé de cannelle et de coriandre;4/5/7;false;4
+noir;Bruges;Ganache de chocolat noir et caramel fondant;4/5;false;4
+noir;Orphée;Duo praliné et mousse de chocolat noir;4/5/7;false;4
+noir;Dentelle;Praliné onctueux aux noisettes enveloppé d’éclats de crêpe dentelle;1/4/5/7;false;4
+noir;Petite meringue chocolat;Suprême de chocolat noir et sa meringue, éclats de fèves de cacao;1/2/4/5;false;4
+noir;Petite meringue café;Suprême de chocolat noir au café et sa meringue, décor de chocolat au lait;1/2/4/5;false;4
+noir;Petite meringue citron;Suprême de chocolat au citron et sa meringue;1/2/4/5/7;false;4
+noir;Chistera;Ganache de chocolat noir à la cerise et au piment d’Espelette;4/5;true;4
+noir;Amandéus;Praliné amandes et amande entière caramélisée;4/5/7;true;4
+noir;Gavroche;Praliné croustillant aux éclats de biscuits et de graines;1/2/4/5/7;true;4
+noir;Cabochon;Duo gianduja et ganache de chocolat au lait et au caramel au beurre salé;4/5/7;false;4
+noir;Bagatelle;Duo d’un coulis de framboise et d’un praliné avec éclats de maïs;1/4/5/7;false;4
+noir;Velvet;Duo gianduja noisettes et crème au beurre au chocolat noir intense, éclats de fèves de cacao;4/5/7;true;4
+noir;Satin;Duo de massepain aux amandes et de gianduja aux noisettes;4/5/7;true;4

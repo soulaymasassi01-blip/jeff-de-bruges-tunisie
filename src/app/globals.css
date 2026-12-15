@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* =============================================================================
+   Design system — Jeff de Bruges Tunisie
+   Couleurs relevées dans les tracés vectoriels du catalogue tunisien 2026/2027
+   (valeurs RGB exactes du PDF). Elles ne remplacent pas une charte officielle
+   (Pantone / codes de marque) qui reste à obtenir auprès de Jeff de Bruges.
+   ========================================================================== */
+@theme {
+  /* Relevées dans le PDF */
+  --color-turquoise: #00b2b8;      /* p.5 « Boîte cacao », étiquettes de prix */
+  --color-teal: #017d80;           /* p.5 étiquettes ballotins (turquoise profond) */
+  --color-chocolate: #441003;      /* p.28 fond de 4e de couverture */
+  --color-cocoa: #3d312c;          /* p.5 « Bleu et Marron » */
+  --color-espresso: #291715;       /* p.7 fond Macao bambou */
+  --color-copper: #cd782a;         /* p.7 titres et prix Macao bambou */
+  /* Dérivées pour l'interface (non issues du PDF) */
+  --color-cream: #f7f1e8;          /* blanc crème, fonds éditoriaux */
+  --color-paper: #fcfaf6;          /* fond principal */
+  --color-sand: #e9dccb;           /* beige naturel, bordures et aplats */
+  --color-sand-dark: #cdb89d;
+  --color-gold: #b88a4a;           /* touche dorée (filets, détails) */
+  --color-ink: #2a1a14;            /* texte principal, contraste AA sur paper/cream */
+  --color-muted: #6b5a50;          /* texte secondaire, contraste AA (≥ 4.5:1) sur paper */
+  --color-teal-ink: #016a6d;       /* turquoise lisible pour du texte sur fond clair (AA) */
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-serif: var(--font-playfair), "Didot", "Bodoni 72", Georgia, serif;
+  --font-sans: var(--font-jost), "Helvetica Neue", Arial, sans-serif;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --animate-fade-up: fade-up 0.8s var(--ease-soft) both;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: none; }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "kern", "liga";
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, .font-display { font-family: var(--font-serif); font-weight: 500; letter-spacing: -0.01em; }
+  ::selection { background: var(--color-turquoise); color: white; }
+  :focus-visible { outline: 2px solid var(--color-teal); outline-offset: 3px; border-radius: 1px; }
+  [dir="rtl"] { /* prévu pour l'arabe */ }
+  input, select, textarea, button { font: inherit; }
+}
+
+@layer components {
+  .container-site { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
+  .eyebrow { font-family: var(--font-sans); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 500; }
+  .title-xl { font-size: clamp(2.4rem, 5.4vw, 4.6rem); line-height: 1.04; }
+  .title-lg { font-size: clamp(2rem, 3.8vw, 3.25rem); line-height: 1.08; }
+  .title-md { font-size: clamp(1.5rem, 2.4vw, 2.1rem); line-height: 1.15; }
+  .prose-jdb { font-size: 1.0625rem; line-height: 1.75; color: var(--color-muted); }
+  .prose-jdb p + p { margin-top: 1em; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 48px;
+    padding: 0.85rem 1.6rem; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+    border-radius: var(--radius-xs); transition: background-color .35s var(--ease-soft), color .35s var(--ease-soft), border-color .35s var(--ease-soft), transform .35s var(--ease-soft);
+    cursor: pointer; white-space: nowrap; }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--color-chocolate); color: var(--color-cream); }
+  .btn-primary:hover { background: var(--color-espresso); }
+  .btn-turquoise { background: var(--color-teal); color: white; }
+  .btn-turquoise:hover { background: var(--color-chocolate); }
+  .btn-outline { border: 1px solid currentColor; }
+  .btn-outline:hover { background: var(--color-chocolate); color: var(--color-cream); border-color: var(--color-chocolate); }
+  .btn-light { background: var(--color-cream); color: var(--color-chocolate); }
+  .btn-light:hover { background: white; }
+  .btn[disabled], .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+
+  .link-underline { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease-soft); padding-bottom: 2px; }
+  .link-underline:hover, .link-underline:focus-visible { background-size: 100% 1px; }
+
+  .field-label { display: block; font-size: .8rem; font-weight: 500; letter-spacing: .04em; margin-bottom: .4rem; color: var(--color-ink); }
+  .field { width: 100%; min-height: 48px; border: 1px solid var(--color-sand-dark); background: white; padding: .7rem .9rem;
+    border-radius: var(--radius-xs); color: var(--color-ink); transition: border-color .2s; }
+  .field:focus { border-color: var(--color-teal); outline: 2px solid color-mix(in srgb, var(--color-teal) 25%, transparent); outline-offset: 0; }
+  .field[aria-invalid="true"] { border-color: #a3301b; }
+  textarea.field { min-height: 140px; resize: vertical; }
+
+  /* Filet décoratif doré inspiré des éclats du catalogue */
+  .rule-gold { width: 48px; height: 1px; background: var(--color-gold); }
+  /* Grain discret façon papier / cacao */
+  .grain { position: relative; isolation: isolate; }
+  .grain::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.27 0 0 0 0 0.06 0 0 0 0 0.01 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  /* Motif losanges des ballotins */
+  .pattern-ballotin { background-color: var(--color-cocoa);
+    background-image: radial-gradient(ellipse 3px 5px at 50% 50%, var(--color-turquoise) 98%, transparent 100%);
+    background-size: 14px 18px; }
+
+  .img-zoom img { transition: transform 1.2s var(--ease-soft); }
+  .img-zoom:hover img, .img-zoom:focus-within img { transform: scale(1.04); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+
+/* Apparition au défilement : amélioration progressive, jamais de contenu masqué par défaut */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal-in linear both;
+      animation-timeline: view();
+      animation-range: entry calc(var(--reveal-delay, 0%)) entry calc(40% + var(--reveal-delay, 0%));
+    }
+    @keyframes reveal-in { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+  }
 }
