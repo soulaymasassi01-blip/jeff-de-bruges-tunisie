@@ -11,7 +11,7 @@ export const metadata = { title: "Section d’accueil" };
 
 /** Champs réellement affichés par chaque bloc de la page d'accueil. */
 const USES: Record<string, { body?: boolean; cta?: boolean; cta2?: boolean; media?: string; secondary?: boolean; collections?: "permanent" | "artisanale"; products?: boolean; help: string }> = {
-  hero: { body: true, cta: true, cta2: true, media: "Image principale", secondary: true, help: "Premier écran du site : titre, texte d’introduction, deux boutons et deux visuels." },
+  hero: { body: true, cta: true, cta2: true, media: "Image principale", secondary: true, help: "Premier écran du site : titre, texte d’introduction, deux boutons et une image principale. Le visuel détouré apparaît sur la page « L’univers »." },
   universes: { collections: "permanent", help: "Grille des univers. Sans sélection, les collections permanentes publiées sont affichées." },
   selection: { cta: true, products: true, help: "Produits mis en avant. Sans sélection, les produits cochés « Mis en avant » sont affichés." },
   occasions: { help: "Les occasions se gèrent dans la liste « Occasions » de la page d’accueil." },
@@ -88,7 +88,7 @@ export default async function SectionEdit({ params }: { params: Promise<{ key: s
             <label className="flex items-center gap-2 text-sm"><input type="checkbox" name="is_visible" defaultChecked={s.is_visible} className="h-4 w-4" /> Section visible sur le site</label>
             <F label="Ordre d’affichage" name="sort_order" hint="Les plus petits nombres s’affichent en premier."><input type="number" className={input} defaultValue={s.sort_order} /></F>
             {u.media ? <MediaPicker name="media_id" label={u.media} media={media} value={s.media_id} upload={uploadInline} /> : <input type="hidden" name="media_id" value={s.media_id ?? ""} />}
-            {u.secondary && <><input type="hidden" name="has_secondary" value="1" /><MediaPicker name="secondary_media_id" label="Visuel secondaire (détouré)" media={media} value={(s.data.secondary_media_id as string) || null} upload={uploadInline} /></>}
+            {u.secondary && <><input type="hidden" name="has_secondary" value="1" /><MediaPicker name="secondary_media_id" label="Visuel détouré (page « L’univers »)" media={media} value={(s.data.secondary_media_id as string) || null} upload={uploadInline} /></>}
             <Submit className="w-full">Enregistrer</Submit>
             <a href="/" target="_blank" rel="noopener" className="text-center text-sm text-teal-ink hover:underline">Voir la page d’accueil</a>
           </div>

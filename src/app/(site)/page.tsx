@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Business, Exceptional, Hero, InstagramBlock, Occasions, SavoirFaire, Selection, StoresBlock, Universes } from "@/components/home/HomeSections";
 import { JsonLd } from "@/components/site/JsonLd";
-import { getCollections, getFeaturedProducts, getHomeSections, getInstagramPosts, getMediaById, getOccasions, getStores } from "@/lib/queries";
+import { getCollections, getFeaturedProducts, getHomeSections, getInstagramPosts, getOccasions, getStores } from "@/lib/queries";
 import { getSettings } from "@/lib/settings";
 import { pageMeta, siteUrl, storesJsonLd } from "@/lib/seo";
 
@@ -17,8 +17,6 @@ export default async function HomePage() {
     getHomeSections(), getCollections(), getOccasions(), getInstagramPosts(), getStores(), getSettings(),
   ]);
   const ordered = Object.values(sections).filter((s) => s.is_visible).sort((a, b) => a.sort_order - b.sort_order);
-  const hero = sections.hero;
-  const secondary = hero ? await getMediaById(hero.data.secondary_media_id as string) : null;
   const selection = sections.selection ? await getFeaturedProducts(sections.selection.data.product_ids as string[]) : [];
 
   return (
@@ -31,7 +29,7 @@ export default async function HomePage() {
       {storesJsonLd(settings, stores).map((d, i) => <JsonLd key={i} data={d} />)}
       {ordered.map((s) => {
         switch (s.key) {
-          case "hero": return <Hero key={s.key} s={s} secondary={secondary} />;
+          case "hero": return <Hero key={s.key} s={s} />;
           case "universes": return <Universes key={s.key} s={s} collections={pick(collections, s.data.collection_ids).length ? pick(collections, s.data.collection_ids) : collections.filter((c) => c.kind !== "artisanale")} />;
           case "selection": return <Selection key={s.key} s={s} products={selection} />;
           case "occasions": return <Occasions key={s.key} s={s} occasions={occasions} />;

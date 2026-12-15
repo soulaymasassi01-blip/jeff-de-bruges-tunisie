@@ -7,7 +7,7 @@ import { Reveal } from "@/components/site/Reveal";
 import { SectionHeading } from "@/components/site/SectionHeading";
 import { mapsDirections, telHref } from "@/lib/format";
 import { theme } from "@/lib/themes";
-import type { Collection, HomeSection, InstagramPost, MediaRef, Occasion, ProductCard as P, Store } from "@/lib/types";
+import type { Collection, HomeSection, InstagramPost, Occasion, ProductCard as P, Store } from "@/lib/types";
 
 const isExternal = (href: string) => /^https?:\/\//.test(href);
 function Cta({ href, label, className }: { href: string; label: string; className: string }) {
@@ -18,32 +18,26 @@ function Cta({ href, label, className }: { href: string; label: string; classNam
 }
 
 /* ---------------------------------------------------------------- HERO */
-export function Hero({ s, secondary }: { s: HomeSection; secondary: MediaRef | null }) {
+export function Hero({ s }: { s: HomeSection }) {
   return (
     <section aria-labelledby="hero-title" className="grain relative overflow-hidden bg-chocolate text-cream">
-      <div className="grid min-h-[min(88svh,860px)] lg:grid-cols-12">
-        <div className="relative z-10 flex flex-col justify-center px-[clamp(1.25rem,5vw,5rem)] py-16 lg:col-span-6 lg:py-24">
+      <div className="grid lg:min-h-[min(calc(100svh-200px),760px)] lg:grid-cols-12">
+        {/* Visuel : en tête sur mobile (repère immédiat), à droite sur grand écran */}
+        {s.media && (
+          <div className="relative aspect-[16/9] max-h-[30svh] w-full sm:max-h-[40svh] lg:order-2 lg:col-span-6 lg:aspect-auto lg:max-h-none">
+            <Image src={s.media.url} alt={s.media.alt} fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
+            <div aria-hidden className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-chocolate to-transparent lg:inset-y-0 lg:left-0 lg:right-auto lg:h-auto lg:w-40 lg:bg-gradient-to-r" />
+          </div>
+        )}
+        <div className={`relative z-10 flex flex-col justify-center px-[clamp(1.25rem,5vw,5rem)] pb-12 pt-5 sm:pb-16 sm:pt-8 lg:order-1 lg:py-14 ${s.media ? "lg:col-span-6" : "lg:col-span-8"}`}>
           {s.eyebrow && <p className="eyebrow animate-fade-up text-turquoise">{s.eyebrow}</p>}
-          <h1 id="hero-title" className="title-xl mt-6 max-w-[14ch] animate-fade-up text-cream [animation-delay:.1s]">{s.title}</h1>
-          <div className="rule-gold mt-8 animate-fade-up [animation-delay:.2s]" />
-          {s.subtitle && <p className="mt-8 max-w-md animate-fade-up text-lg leading-relaxed text-cream/80 [animation-delay:.25s]">{s.subtitle}</p>}
-          <div className="mt-10 flex animate-fade-up flex-col gap-3 [animation-delay:.35s] sm:flex-row">
+          <h1 id="hero-title" className="title-xl mt-3 max-w-[14ch] lg:max-w-none lg:text-[clamp(2.75rem,4.4vw,4.6rem)] animate-fade-up text-balance text-cream [animation-delay:.1s] lg:mt-5">{s.title}</h1>
+          <div className="rule-gold mt-6 hidden animate-fade-up sm:block [animation-delay:.2s] lg:mt-6" />
+          {s.subtitle && <p className="mt-4 max-w-md animate-fade-up text-pretty sm:mt-6 text-lg leading-relaxed text-cream/80 [animation-delay:.25s] lg:mt-6">{s.subtitle}</p>}
+          <div className="mt-6 flex animate-fade-up flex-col gap-3 sm:mt-8 [animation-delay:.35s] sm:flex-row lg:mt-8">
             <Cta href={s.cta_href} label={s.cta_label} className="btn btn-light" />
             <Cta href={s.cta2_href} label={s.cta2_label} className="btn btn-outline text-cream hover:!border-cream hover:!bg-cream hover:!text-chocolate" />
           </div>
-        </div>
-        <div className="relative min-h-[420px] lg:col-span-6">
-          {s.media && (
-            <Image src={s.media.url} alt={s.media.alt} fill priority sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
-          )}
-          <div aria-hidden className="absolute inset-y-0 left-0 hidden w-40 bg-gradient-to-r from-chocolate to-transparent lg:block" />
-          {secondary && (
-            <div className="absolute -bottom-6 left-1/2 w-[min(78%,520px)] -translate-x-1/2 lg:bottom-8 lg:left-[6%] lg:w-[min(62%,500px)] lg:translate-x-0">
-              <div className="relative aspect-[1529/1251] drop-shadow-[0_30px_40px_rgba(0,0,0,.45)]">
-                <Image src={secondary.url} alt={secondary.alt} fill sizes="(min-width: 1024px) 34vw, 78vw" className="object-contain" />
-              </div>
-            </div>
-          )}
         </div>
       </div>
     </section>
