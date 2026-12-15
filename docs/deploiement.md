@@ -9,7 +9,7 @@ Voir le [README](../README.md#démarrage-rapide-développement). En résumé : `
 ### 2.1 Supabase (base de données et images)
 
 1. Créez un projet Supabase, de préférence dans une région européenne proche de la Tunisie (Francfort ou Paris).
-2. **Database > Connection string > Transaction pooler** (port **6543**) : copiez l'URL. Elle servira de `DATABASE_URL`. Les requêtes préparées sont désactivées automatiquement sur ce port.
+2. **Connect > Session pooler** (port **5432**, hôte `aws-0-<région>.pooler.supabase.com`) : copiez l'URL. Elle servira de `DATABASE_URL`. N'utilisez pas le *Transaction pooler* (port 6543) : la bibliothèque `postgres` y envoie plusieurs requêtes à la suite sur une même connexion et certaines réponses restent bloquées, ce qui fige le build Vercel (« took more than 60 seconds »).
 3. Depuis votre poste, avec cette URL dans `.env.local` :
 
    ```bash
@@ -35,8 +35,8 @@ Voir le [README](../README.md#démarrage-rapide-développement). En résumé : `
 
 | Variable | Valeur |
 | --- | --- |
-| `DATABASE_URL` | URL du pooler Supabase, port 6543 |
-| `DATABASE_POOL_MAX` | `3` |
+| `DATABASE_URL` | URL du pooler Supabase en mode session, port 5432 |
+| `DATABASE_POOL_MAX` | `2` |
 | `SITE_URL` | domaine final, par ex. `https://www.jeffdebruges.tn` |
 | `SESSION_SECRET` | 48 caractères aléatoires (`openssl rand -base64 48`) |
 | `STORAGE_DRIVER` | `supabase` |

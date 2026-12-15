@@ -3,7 +3,8 @@ import postgres from "postgres";
 
 /**
  * Connexion PostgreSQL côté serveur uniquement (jamais exposée au navigateur).
- * En production (Supabase) : utiliser l'URL du « Transaction pooler » (port 6543).
+ * En production (Supabase) : utiliser l'URL du « Session pooler » (port 5432).
+ * Si le port 6543 (pooler transactionnel) est utilisé, les requêtes préparées sont désactivées.
  */
 declare global {
   var __jdbSql: postgres.Sql | undefined;
