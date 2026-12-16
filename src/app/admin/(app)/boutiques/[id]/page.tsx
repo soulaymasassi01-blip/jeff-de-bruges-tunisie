@@ -9,7 +9,7 @@ import { deleteStore, saveStore } from "../../../actions/content";
 import { uploadInline } from "../../../actions/media";
 
 export const metadata = { title: "Boutique" };
-type Row = { id: string; name: string; slug: string; address: string; city: string; phones: string[]; email: string; opening_hours: string; latitude: number | null; longitude: number | null; location_verified: boolean; maps_query: string; media_id: string | null; sort_order: number; is_published: boolean };
+type Row = { id: string; name: string; slug: string; address: string; city: string; phones: string[]; email: string; opening_hours: string; description: string; latitude: number | null; longitude: number | null; location_verified: boolean; maps_query: string; media_id: string | null; sort_order: number; is_published: boolean };
 
 export default async function StoreEdit({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ ok?: string }> }) {
   const user = await requireUser();
@@ -34,6 +34,7 @@ export default async function StoreEdit({ params, searchParams }: { params: Prom
               <F label="Téléphones" name="phones" hint="Un numéro par ligne, au format +216 71 000 000."><textarea rows={3} className={input} defaultValue={s?.phones.join("\n")} /></F>
               <F label="E-mail de la boutique" name="email"><input type="email" className={input} defaultValue={s?.email} /></F>
               <F label="Horaires d’ouverture" name="opening_hours" hint="Vide = « Appelez la boutique » sur le site. Une ligne par jour ou plage, par ex. « Lundi – Samedi : 9 h – 20 h »." className="sm:col-span-2"><textarea rows={4} className={input} defaultValue={s?.opening_hours} /></F>
+              <F label="Présentation" name="description" hint="Texte affiché sur la page de la boutique. Laissez vide pour ne pas afficher de présentation." className="sm:col-span-2"><textarea rows={5} className={input} defaultValue={s?.description} /></F>
               <F label="Adresse (slug)" name="slug" hint="Laissez vide pour la générer automatiquement."><input className={input} defaultValue={s?.slug} /></F>
             </div>
           </Card>

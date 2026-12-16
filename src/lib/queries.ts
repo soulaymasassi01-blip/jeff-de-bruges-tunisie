@@ -109,10 +109,13 @@ export const getCollections = cache(async (): Promise<Collection[]> => {
 export const getStores = cache(async (): Promise<Store[]> => {
   const rows = await sql<(Omit<Store, "image"> & { image: RawMedia })[]>`
     select s.id, s.slug, s.name, s.address, s.city, s.phones, s.email, s.opening_hours, s.latitude, s.longitude,
-      s.location_verified, s.maps_query, ${mediaJson("m")} as image
+      s.location_verified, s.maps_query, s.description, ${mediaJson("m")} as image
     from stores s left join media m on m.id = s.media_id where s.is_published order by s.sort_order, s.name`;
   return rows.map((r) => ({ ...r, image: toMedia(r.image) }));
 });
+
+export const getStore = cache(async (slug: string): Promise<Store | null> =>
+  (await getStores()).find((s) => s.slug === slug) ?? null);
 
 export const getRecipes = cache(async (): Promise<Recipe[]> => {
   const rows = await sql<(Omit<Recipe, "image"> & { image: RawMedia })[]>`

@@ -150,7 +150,7 @@ const storeSchema = z.object({
   name: z.string().trim().min(2, "Le nom est obligatoire.").max(120), slug: z.string(),
   address: z.string().trim().min(3, "L’adresse est obligatoire.").max(300), city: z.string().trim().max(120),
   email: z.union([z.literal(""), z.string().trim().email("Adresse e-mail invalide.")]),
-  opening_hours: z.string().trim().max(1000), maps_query: z.string().trim().max(300), sort_order: order,
+  opening_hours: z.string().trim().max(1000), description: z.string().trim().max(3000), maps_query: z.string().trim().max(300), sort_order: order,
   latitude: z.string().trim(), longitude: z.string().trim(),
 });
 const coord = (v: string, max: number) => { if (!v) return null; const n = Number(v.replace(",", ".")); return Number.isFinite(n) && Math.abs(n) <= max ? n : NaN; };
@@ -174,10 +174,10 @@ export async function saveStore(id: string | null, _: ActionResult, fd: FormData
   const media = uuidOrNull(fd.get("media_id")), pub = on(fd, "is_published");
   let newId = id;
   if (id) await sql`update stores set name = ${d.name}, slug = ${slug.data}, address = ${d.address}, city = ${d.city}, phones = ${phones}, email = ${d.email},
-      opening_hours = ${d.opening_hours}, latitude = ${lat}, longitude = ${lng}, location_verified = ${verified}, maps_query = ${d.maps_query},
+      opening_hours = ${d.opening_hours}, description = ${d.description}, latitude = ${lat}, longitude = ${lng}, location_verified = ${verified}, maps_query = ${d.maps_query},
       media_id = ${media}, sort_order = ${d.sort_order}, is_published = ${pub} where id = ${id}`;
-  else [{ id: newId }] = await sql<{ id: string }[]>`insert into stores (name, slug, address, city, phones, email, opening_hours, latitude, longitude, location_verified, maps_query, media_id, sort_order, is_published)
-      values (${d.name}, ${slug.data}, ${d.address}, ${d.city}, ${phones}, ${d.email}, ${d.opening_hours}, ${lat}, ${lng}, ${verified}, ${d.maps_query}, ${media}, ${d.sort_order}, ${pub}) returning id`;
+  else [{ id: newId }] = await sql<{ id: string }[]>`insert into stores (name, slug, address, city, phones, email, opening_hours, description, latitude, longitude, location_verified, maps_query, media_id, sort_order, is_published)
+      values (${d.name}, ${slug.data}, ${d.address}, ${d.city}, ${phones}, ${d.email}, ${d.opening_hours}, ${d.description}, ${lat}, ${lng}, ${verified}, ${d.maps_query}, ${media}, ${d.sort_order}, ${pub}) returning id`;
   await audit(user, id ? "update" : "create", "store", newId, `Boutique « ${d.name} »${verified ? " (emplacement vérifié)" : ""}`);
   refreshSite();
   if (!id) redirect(`/admin/boutiques/${newId}?ok=cree`);

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Clock, Mail, MapPin, Phone } from "lucide-react";
 import { JsonLd } from "@/components/site/JsonLd";
 import { PageHeader } from "@/components/site/PageHeader";
 import { mapsDirections, telHref } from "@/lib/format";
@@ -42,7 +43,7 @@ export default async function StoresPage() {
                 )}
               </div>
               <div className="flex flex-col gap-5">
-                <h2 id={`st-${s.slug}`} className="title-md text-chocolate">{s.name}</h2>
+                <h2 id={`st-${s.slug}`} className="title-md text-chocolate"><Link href={`/boutiques/${s.slug}`} className="hover:text-teal-ink">{s.name}</Link></h2>
                 <p className="flex items-start gap-3 text-ink"><MapPin aria-hidden className="mt-1 h-4 w-4 shrink-0 text-teal-ink" />{s.address}{s.city ? `, ${s.city}` : ""}</p>
                 <ul className="flex flex-col gap-2">
                   {s.phones.map((p) => <li key={p}><a href={telHref(p)} className="inline-flex items-center gap-3 text-ink link-underline"><Phone aria-hidden className="h-4 w-4 text-teal-ink" />{p}</a></li>)}
@@ -58,6 +59,9 @@ export default async function StoresPage() {
                     target="_blank" rel="noopener noreferrer" className="btn btn-primary"><MapPin aria-hidden className="h-4 w-4" /> Itinéraire<span className="sr-only"> (nouvel onglet)</span></a>
                   {s.phones[0] && <a href={telHref(s.phones[0])} className="btn btn-outline text-chocolate"><Phone aria-hidden className="h-4 w-4" /> Appeler</a>}
                 </div>
+                <Link href={`/boutiques/${s.slug}`} className="inline-flex items-center gap-2 self-start text-[0.74rem] uppercase tracking-[0.18em] link-underline">
+                  Voir la page de la boutique<span className="sr-only"> {s.name}</span> <ArrowRight aria-hidden className="h-4 w-4" />
+                </Link>
               </div>
             </section>
           );

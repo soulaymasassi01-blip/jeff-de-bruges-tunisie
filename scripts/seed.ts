@@ -6,7 +6,7 @@
  *                                 (les demandes, messages, comptes et le journal ne sont jamais touchés)
  */
 import postgres from "postgres";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { loadEnv } from "./load-env";
 
@@ -151,6 +151,34 @@ async function seedStores() {
   }
 }
 
+/** Complète les boutiques avec la fiche officielle jeff-de-bruges.com (champs encore vides seulement). */
+async function seedStoreComplements() {
+  const file = join(process.cwd(), "data", "boutiques", "complements-officiels.json");
+  if (!existsSync(file)) return;
+  type Extra = { slug: string; city: string; email: string; opening_hours: string; latitude: number; longitude: number; description: string;
+    image?: { path: string; width: number; height: number; size_bytes: number; alt: string; source: string } };
+  const extra = (JSON.parse(readFileSync(file, "utf8")) as { stores: Extra[] }).stores;
+  for (const x of extra) {
+    let mediaId: string | null = null;
+    if (x.image) {
+      const filename = x.image.path.split("/").pop()!;
+      const [m] = await sql<{ id: string }[]>`select id from media where path = ${x.image.path}`;
+      mediaId = m?.id ?? (await sql<{ id: string }[]>`insert into media (storage, path, filename, mime_type, width, height, size_bytes, alt, source, rights_status, folder)
+        values ('static', ${x.image.path}, ${filename}, 'image/webp', ${x.image.width}, ${x.image.height}, ${x.image.size_bytes}, ${x.image.alt}, ${x.image.source}, 'a_verifier', 'boutiques')
+        returning id`)[0].id;
+    }
+    await sql`update stores set
+        city = case when city in ('', 'Tunis') then ${x.city} else city end,
+        email = case when email = '' then ${x.email} else email end,
+        opening_hours = case when opening_hours = '' then ${x.opening_hours} else opening_hours end,
+        description = case when description = '' then ${x.description} else description end,
+        latitude = coalesce(latitude, ${x.latitude}), longitude = coalesce(longitude, ${x.longitude}),
+        location_verified = case when latitude is null then true else location_verified end,
+        media_id = coalesce(media_id, ${mediaId})
+      where slug = ${x.slug}`;
+  }
+}
+
 async function seedEditorial(colIds: Map<string, string>) {
   await sql`insert into banners (text, link_label, link_href, sort_order)
             select 'Découvrez nos collections gourmandes et nos créations à offrir.', 'Voir les collections', '/collections', 0
@@ -285,6 +313,7 @@ async function main() {
   await seedProducts(catIds, colIds);
   await seedRecipes();
   await seedStores();
+  await seedStoreComplements();
   await seedEditorial(colIds);
   await seedSettingsAndIssues();
   await sql`insert into audit_logs (actor_email, action, entity, summary)

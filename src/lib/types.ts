@@ -32,7 +32,7 @@ export type Collection = {
 export type Store = {
   id: string; slug: string; name: string; address: string; city: string; phones: string[]; email: string;
   opening_hours: string; latitude: number | null; longitude: number | null; location_verified: boolean;
-  maps_query: string; image: MediaRef | null;
+  maps_query: string; description: string; image: MediaRef | null;
 };
 
 export type Recipe = {

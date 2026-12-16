@@ -1,0 +1,22 @@
+{
+  "_source": "Fiche boutique officielle https://www.jeff-de-bruges.com/jeff-de-bruges-tunis-el-menzah-5 (code CTU002), relevée le 16/12/2026. Ne complète que les champs encore vides en base.",
+  "stores": [
+    {
+      "slug": "el-menzah-5",
+      "city": "1004 Tunis",
+      "email": "jeff.de.bruges.tunisie@gmail.com",
+      "opening_hours": "Lundi – Samedi : 9 h 30 – 20 h 30\nDimanche : 9 h 30 – 17 h",
+      "latitude": 36.8443403,
+      "longitude": 10.1705227,
+      "description": "Jeff de Bruges, chocolatier cacaoculteur, vous accueille au sein de sa boutique d’El Menzah 5. Le chocolat est le cadeau par excellence lorsque l’on est invité chez des amis, pour remercier quelqu’un ou tout simplement pour se faire plaisir.\n\nNotre boutique vous accueille dans un écrin de gourmandise et vous propose mille et une idées cadeaux sans cesse renouvelées : pralinés croustillants, ganaches intenses, chocolats biscuités, ours en guimauve, tablettes de chocolat à personnaliser… la créativité de nos maîtres-chocolatiers est sans limite !\n\nNotre équipe est à votre écoute pour vous guider dans le choix d’un coffret cadeau ou la confection d’un ballotin de chocolats sur mesure.",
+      "image": {
+        "path": "/media/boutiques/el-menzah-5.webp",
+        "width": 1080,
+        "height": 810,
+        "size_bytes": 107604,
+        "alt": "Devanture d’une boutique Jeff de Bruges, avec vitrines de chocolats et machines à glaces",
+        "source": "jeff-de-bruges.com — fiche boutique El Menzah 5 (photo CTU002_1). Lieu exact de la photo à confirmer."
+      }
+    }
+  ]
+}
