@@ -156,7 +156,7 @@ async function seedStoreComplements() {
   const file = join(process.cwd(), "data", "boutiques", "complements-officiels.json");
   if (!existsSync(file)) return;
   type Extra = { slug: string; city: string; email: string; opening_hours: string; latitude: number; longitude: number; description: string;
-    image?: { path: string; width: number; height: number; size_bytes: number; alt: string; source: string } };
+    image?: { path: string; width: number; height: number; size_bytes: number; alt: string; source: string; rights_status?: string } };
   const extra = (JSON.parse(readFileSync(file, "utf8")) as { stores: Extra[] }).stores;
   for (const x of extra) {
     let mediaId: string | null = null;
@@ -164,7 +164,7 @@ async function seedStoreComplements() {
       const filename = x.image.path.split("/").pop()!;
       const [m] = await sql<{ id: string }[]>`select id from media where path = ${x.image.path}`;
       mediaId = m?.id ?? (await sql<{ id: string }[]>`insert into media (storage, path, filename, mime_type, width, height, size_bytes, alt, source, rights_status, folder)
-        values ('static', ${x.image.path}, ${filename}, 'image/webp', ${x.image.width}, ${x.image.height}, ${x.image.size_bytes}, ${x.image.alt}, ${x.image.source}, 'a_verifier', 'boutiques')
+        values ('static', ${x.image.path}, ${filename}, 'image/webp', ${x.image.width}, ${x.image.height}, ${x.image.size_bytes}, ${x.image.alt}, ${x.image.source}, ${x.image.rights_status ?? "a_verifier"}, 'boutiques')
         returning id`)[0].id;
     }
     await sql`update stores set

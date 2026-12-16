@@ -66,7 +66,7 @@ Adresse, téléphones (un par ligne), e-mail, photo.
 
 - **Horaires** : tant qu'ils sont vides, le site affiche « Appelez la boutique ». N'indiquez que des horaires confirmés.
 - **Présentation** : texte affiché sur la page de la boutique (`/boutiques/<adresse>`). Séparez les paragraphes par une ligne vide.
-- **Page de la boutique** : chaque boutique publiée a sa propre page (photo, coordonnées, horaires, plan d'accès si l'emplacement est vérifié). La fiche d'El Menzah 5 a été complétée depuis la page officielle jeff-de-bruges.com ; sa photo est marquée « à vérifier » dans la médiathèque.
+- **Page de la boutique** : chaque boutique publiée a sa propre page (photo, coordonnées, horaires, plan d'accès si l'emplacement est vérifié). La fiche d'El Menzah 5 a été complétée depuis la page officielle jeff-de-bruges.com  ; sa photo a été confirmée par Jeff de Bruges Tunisie.
 - **Carte** : saisissez la latitude et la longitude relevées sur place, puis cochez « emplacement vérifié ». La carte n'apparaît qu'à cette condition. Le bouton « Itinéraire » utilise toujours le champ « Recherche d'itinéraire ».
 
 ## Demandes
